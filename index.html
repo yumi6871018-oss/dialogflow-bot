@@ -7,27 +7,16 @@
   <style>
     body {
       font-family: sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 16px;
+      padding: 20px;
       margin: 0;
       background-color: #f5f7fa;
     }
     .info {
       text-align: center;
-      margin-bottom: 12px;
+      margin-top: 12px;
     }
     .info h3 { margin: 4px 0; }
     .info p { margin: 4px 0; color: #555; font-size: 14px; }
-    iframe {
-      width: 100%;
-      max-width: 420px;
-      height: 500px;
-      border: 1px solid #ccc;
-      border-radius: 8px;
-      background: #fff;
-    }
   </style>
 </head>
 <body>
@@ -36,7 +25,14 @@
     <p>B13282104 郭千慈</p>
   </div>
 
-  <!-- 把 Dialogflow 複製來的 <iframe ...></iframe> 整段貼在下面這行 -->
-  <iframe height="430" width="350" src="https://bot.dialogflow.com/fb07f141-562c-441f-bceb-8383d5ed7f70"></iframe>
+  <!-- 把 Dialogflow Messenger 複製來的整段程式碼貼在下面這行 -->
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="11"
+  agent-id="fb07f141-562c-441f-bceb-8383d5ed7f70"
+  language-code="zh-tw"
+></df-messenger>
+
 </body>
 </html>
